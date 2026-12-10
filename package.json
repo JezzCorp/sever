@@ -1,0 +1,9 @@
+{
+  "name": "tapgame-broadcast",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Рассылка ивентов и сообщений всем игрокам",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=16" }
+}
